@@ -1,0 +1,15 @@
+{
+  "search": "",
+  "tags": true,
+  "orphans": true,
+  "depth": 1,
+  "groups": [],
+  "arrows": false,
+  "textFade": 0,
+  "nodeSize": 1,
+  "linkThickness": 1,
+  "center": 0.5,
+  "repel": 10,
+  "linkForce": 1,
+  "linkDistance": 60
+}

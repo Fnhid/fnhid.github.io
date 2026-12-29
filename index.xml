@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Fnhid</title>
+      <link>https://fnhid.github.io</link>
+      <description>최근 10 건 on Fnhid</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Gumbel-Softmax</title>
+    <link>https://fnhid.github.io/posts/gumbel-softmax</link>
+    <guid>https://fnhid.github.io/posts/gumbel-softmax</guid>
+    <description>Gumbel-Softmax를 이용하면 Categorical Distribution를 역전파 알고리즘으로 학습할 수 있음</description>
+    <pubDate>Thu, 02 Apr 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>NPDA에서 CFG로 변환하기</title>
+    <link>https://fnhid.github.io/posts/npda-to-cfg</link>
+    <guid>https://fnhid.github.io/posts/npda-to-cfg</guid>
+    <description>NPDA M이 주어졌을 때, 동등한 문법 G를 구성하는 과정은 다음과 같다. 이러한 NPDA가 있을 때, 규칙을 사용하여 아래와 같이 CFG로 변환할 수 있다. String &quot;abba&quot;를 해당 문법에서 derive할 수 있다.</description>
+    <pubDate>Sat, 06 Dec 2025 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>[c++] yacht dice 개발기 + issue</title>
+    <link>https://fnhid.github.io/posts/yacht-dice</link>
+    <guid>https://fnhid.github.io/posts/yacht-dice</guid>
+    <description>방학 기간에 심심해서 콘솔에서 돌아가는 yacht dice (야추 다이스)를 만들었다. 주사위 5개를 굴리고 골라서 족보만드는 주사위 포커느낌의 게임이다. 침착맨님이 하시는거 보고 재밌겠다 싶긴 했는데, 마침 여러모로 계기가 맞아.. 만들어보았다.</description>
+    <pubDate>Fri, 09 Aug 2024 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>ubuntu 16.04에서 gef 에러 발생하는 경우</title>
+    <link>https://fnhid.github.io/posts/gef-ubuntu-1604</link>
+    <guid>https://fnhid.github.io/posts/gef-ubuntu-1604</guid>
+    <description>2022년 1월부터 gef의 python require version이 3.6으로 올라감. 근데 16.04의 기본 python version은 3.5임. 3.6 이상으로 올리거나, 구버전 gef을 설치해야함</description>
+    <pubDate>Fri, 17 Jun 2022 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>ELF format 함수 프롤로그 &amp; 에필로그 뜯어보기</title>
+    <link>https://fnhid.github.io/posts/elf-prologue-epilogue</link>
+    <guid>https://fnhid.github.io/posts/elf-prologue-epilogue</guid>
+    <description>계속 스택 볼 때 뭔가 헷갈려서, 이 참에 확실하게 정리하고 가려 한다. 일단 스택 프레임에 대한 이해가 필요한데, 링크로 대체한다. 오늘 준비한 간단한 코드이다. add()의 return값 + 1을 출력해준다. gcc 7.5.0로 컴파일했다.</description>
+    <pubDate>Mon, 07 Feb 2022 00:00:00 GMT</pubDate>
+  </item></channel>
+  </rss>
